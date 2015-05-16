@@ -1,0 +1,1 @@
+There are x different kinds of terrain. These kinds of terrain offer resource and military bonuses. 
