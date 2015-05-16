@@ -1,0 +1,1 @@
+In [insert name here] there are x base resources. These resources can be mined directly from the map and are used to produce units and upgrade tech.
